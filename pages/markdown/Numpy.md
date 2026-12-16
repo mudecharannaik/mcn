@@ -29,39 +29,6 @@ import numpy as np
 
 ---
 
-## Table of Contents
-
-0. [The 60-Second Quick Reference](#0-the-60-second-quick-reference)
-1. [What is NumPy?](#1-what-is-numpy)
-2. [Install, Import, Version](#2-install-import-version)
-3. [NumPy vs Python Lists](#3-numpy-vs-python-lists)
-4. [Creating Arrays](#4-creating-arrays)
-5. [Array Properties](#5-array-properties)
-6. [Indexing](#6-indexing)
-7. [Slicing](#7-slicing)
-8. [Boolean Indexing](#8-boolean-indexing)
-9. [Changing Array Values](#9-changing-array-values)
-10. [Array Arithmetic](#10-array-arithmetic)
-11. [Broadcasting](#11-broadcasting)
-12. [Mathematical Functions](#12-mathematical-functions)
-13. [Reshaping Arrays](#13-reshaping-arrays)
-14. [Combining & Splitting Arrays](#14-combining--splitting-arrays)
-15. [Aggregation & Statistics](#15-aggregation--statistics)
-16. [Understanding axis](#16-understanding-axis)
-17. [Working with 2D Arrays](#17-working-with-2d-arrays)
-18. [Working with 3D Arrays](#18-working-with-3d-arrays)
-19. [Linear Algebra Basics](#19-linear-algebra-basics)
-20. [Saving & Loading Arrays](#20-saving--loading-arrays)
-21. [Common Data Manipulation Patterns](#21-common-data-manipulation-patterns)
-22. [Practical Examples](#22-practical-examples)
-23. [A Simple Mental Model](#23-a-simple-mental-model)
-24. [Common Beginner Mistakes](#24-common-beginner-mistakes)
-25. [NumPy vs Loops](#25-numpy-vs-loops)
-26. [Performance Tips](#26-performance-tips)
-27. [Master Cheat Sheet Table](#27-master-cheat-sheet-table)
-28. [Function Index A–Z](#28-function-index-az)
-29. [Learning Checklist & Next Steps](#29-learning-checklist--next-steps)
-30. [Final Takeaway](#30-final-takeaway)
 
 ---
 
